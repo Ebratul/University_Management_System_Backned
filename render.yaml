@@ -13,9 +13,8 @@ services:
   - type: web
     name: university-api
     runtime: docker
-    # Monorepo: the API lives in backend/, so the build context is that folder.
-    dockerfilePath: ./backend/Dockerfile
-    dockerContext: ./backend
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     plan: free
     healthCheckPath: /api/v1/health
     envVars:
